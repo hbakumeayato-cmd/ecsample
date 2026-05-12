@@ -12,9 +12,9 @@ import org.springframework.web.bind.annotation.RequestMapping;
 import org.springframework.web.bind.annotation.RequestParam;
 
 import com.example.ecsample.mapper.ProductMapper;
-import com.example.ecsample.service.CartService;
 import com.example.entity.CartItem;
 import com.example.entity.Product;
+import com.example.service.CartService;
 
 @Controller
 @RequestMapping("/cart")
