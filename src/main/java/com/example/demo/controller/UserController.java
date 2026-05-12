@@ -41,3 +41,5 @@ public class UserController {
 		return "user/result";
 	}
 }
+
+//Gitの練習
